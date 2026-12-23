@@ -64,3 +64,8 @@ ausliefern, etwa `python -m http.server`, und die Seite öffnen.
 
 Die Lizenzen der in `dhrt.wasm` enthaltenen Bibliotheken stehen in
 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+
+## Lizenz
+
+Wahlweise [MIT](LICENSE-MIT) oder [Apache 2.0](LICENSE-APACHE). Für die
+Bibliotheken in `dhrt.wasm` gelten deren eigene Lizenzen, siehe oben.
